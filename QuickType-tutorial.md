@@ -1,1 +1,1 @@
-Welcome to the quicktype wiki!
+When the application is started, a window will appear with a text box and a list box. To dismiss the application either press <kbd>ESC</kbd> or <kbd>ALT</kbd>+<kbd>,</kbd>. To 
